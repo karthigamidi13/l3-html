@@ -1,0 +1,145 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My School Project</title>
+    <meta charset="UTF-8">
+</head>
+
+<body>
+
+    <h1>My School Project</h1>
+
+    <!-- Useful Learning Links -->
+    <h2>Useful Learning Links</h2>
+
+    <p>Here are some useful websites for learning:</p>
+
+    <a href="https://www.google.com" target="_blank">Google</a><br>
+    <a href="https://www.wikipedia.org" target="_blank">Wikipedia</a><br>
+    <a href="https://www.youtube.com" target="_blank">YouTube</a>
+
+    <hr>
+
+    <!-- Ordered List -->
+    <h2>My Morning School Routine</h2>
+
+    <ol>
+        <li>Wake up early</li>
+        <li>Brush my teeth</li>
+        <li>Take a bath</li>
+        <li>Eat breakfast</li>
+        <li>Get ready for school</li>
+        <li>Go to school</li>
+    </ol>
+
+    <hr>
+
+    <!-- Unordered List -->
+    <h2>Things I Want in My Dream School</h2>
+
+    <ul>
+        <li>Big classrooms</li>
+        <li>Science laboratory</li>
+        <li>Computer laboratory</li>
+        <li>Large playground</li>
+        <li>Library</li>
+    </ul>
+
+    <hr>
+
+    <!-- Description List -->
+    <h2>School Subject Descriptions</h2>
+
+    <dl>
+        <dt>Mathematics</dt>
+        <dd>It teaches us numbers and calculations.</dd>
+
+        <dt>Science</dt>
+        <dd>It teaches us about nature and the world.</dd>
+
+        <dt>English</dt>
+        <dd>It helps us improve our reading and writing skills.</dd>
+
+        <dt>Social Studies</dt>
+        <dd>It teaches us about history and geography.</dd>
+    </dl>
+
+    <hr>
+
+    <!-- Timetable Table -->
+    <h2>My School Timetable</h2>
+
+    <table border="3">
+        <tr>
+            <th>Day</th>
+            <th>First Period</th>
+            <th>Second Period</th>
+            <th>Third Period</th>
+        </tr>
+
+        <tr>
+            <td>Monday</td>
+            <td>Maths</td>
+            <td>English</td>
+            <td>Science</td>
+        </tr>
+
+        <tr>
+            <td>Tuesday</td>
+            <td>Science</td>
+            <td>Maths</td>
+            <td>Social</td>
+        </tr>
+
+        <tr>
+            <td>Wednesday</td>
+            <td>English</td>
+            <td>Science</td>
+            <td>Maths</td>
+        </tr>
+
+        <tr>
+            <td>Thursday</td>
+            <td>Social</td>
+            <td>English</td>
+            <td>Computer</td>
+        </tr>
+
+        <tr>
+            <td>Friday</td>
+            <td>Maths</td>
+            <td>Computer</td>
+            <td>Science</td>
+        </tr>
+    </table>
+
+    <hr>
+
+    <!-- Activities Table -->
+    <h2>My School Activities</h2>
+
+    <table border="2">
+        <tr>
+            <th>Activity</th>
+            <th>Day</th>
+        </tr>
+
+        <tr>
+            <td>Drawing</td>
+            <td>Monday</td>
+        </tr>
+
+        <tr>
+            <td>Sports</td>
+            <td>Wednesday</td>
+        </tr>
+
+        <tr>
+            <td>Music</td>
+            <td>Friday</td>
+        </tr>
+    </table>
+
+</body>
+</html>
